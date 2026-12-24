@@ -1,0 +1,14 @@
+[Unit]
+Description=Mooban Wireless Joypad Controller BLE driver
+After=bluetooth.service
+Wants=bluetooth.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -u /var/usrlocal/bin/mooban-joy.py
+Restart=always
+RestartSec=2
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
