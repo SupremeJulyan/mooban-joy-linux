@@ -4,8 +4,15 @@ Linux userspace driver for Mooban / 悟班 third-party Switch Joy-Con halves
 (`BLE_Joy_L-*` / `BLE_Joy_R-*`, company ID `0x6C42`), plus notes and a
 binary patch for the BlueZ issue that makes unpaired halves drop on connect.
 
-Tested on **ArmadaOS-Freedom 20261122** (aarch64, kernel 7.2.6, BlueZ 5.88,
-Python 3.14) with:
+## Operating system / compatibility
+
+- **OS tested:** ArmadaOS-Freedom 20261122 (Fedora Atomic / ostree based, aarch64)
+- **Kernel:** 7.2.6 (aarch64)
+- **BlueZ:** 5.88 (`bluez-5.88-1.fc44.aarch64`)
+- **Python:** 3.14 with `python3-dbus`, `python3-gobject`, `python3-evdev`
+- **Display/desktop:** KDE Plasma (Bluetooth stack is desktop-independent)
+
+Tested with:
 
 - left half: `BLE_Joy_L-752332` (`98:B6:ED:75:23:32`)
 - right half: `BLE_Joy_R-299A5F` (`98:B6:ED:29:9A:5F`)
